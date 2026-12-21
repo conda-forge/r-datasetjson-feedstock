@@ -3,7 +3,7 @@
 
 package:
   name: r-datasetjson
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c01f720b748cc11dd3188ea23852c518c4dbd20ece4295accefd4b95c067ad7e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
